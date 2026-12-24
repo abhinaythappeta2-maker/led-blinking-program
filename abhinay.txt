@@ -1,0 +1,11 @@
+4)1000 ms Blinks slowly
+500 ms	Blinks faster
+200 ms	Blinks very fast
+2000 ms	Blinks very slowly
+
+
+
+5)- It protects the LED from excessive current.
+- It prevents the LED from getting damaged or burning out.
+- It helps control the brightness of the LED.
+- It protects the Arduino output pin.
